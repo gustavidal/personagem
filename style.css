@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+ul, ol, li{
+    list-style: none;
+}
+
+h1{
+    color: #f00;
+    font-size: 50px;
+    text-align: center;
+}
+
+h2{
+    color: #00f;
+    font-size: 25px;
+    margin-left: 20px;
+}
+
+h3{
+    color: #f4a261;
+    font-size: 25px;
+    margin-left: 20px;
+}
+
+.img{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+.img img{
+    height: 550px;
+    margin: 20px;
+}
+
+p{
+    justify-content: left;
+    margin-left: 15px;
+}
